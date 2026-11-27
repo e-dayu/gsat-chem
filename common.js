@@ -13,7 +13,8 @@ const R = String.raw;
 const tex = (s, display) => katex.renderToString(s, {displayMode: !!display, throwOnError: false, strict: false});
 const dec = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 // 迷你標記：[[H2SO4]] → 化學式；$...$ → 數學式
-const md = s => s.replace(/\[\[(.+?)\]\]|\$(.+?)\$/g, (_, c, m) => c ? tex(`\\ce{${dec(c)}}`) : tex(dec(m)));
+// 長的式子（反應式）包一層，手機上太寬時可以左右滑，不會把版面撐破
+const md = s => s.replace(/\[\[(.+?)\]\]|\$(.+?)\$/g, (_, c, m) => { const src = dec(c ?? m), o = c ? tex(`\\ce{${src}}`) : tex(src); return /->|<=>|<-/.test(src) || src.length > 22 ? `<span class="cx">${o}</span>` : o; });
 const lerp = (a, b, t) => a + (b - a) * t;
 const wait = s => new Promise(r => setTimeout(r, reduce ? 0 : s * 1000));
 const HALO = 'paint-order:stroke;stroke:#fff;stroke-width:5px;';

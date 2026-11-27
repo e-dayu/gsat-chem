@@ -192,3 +192,4 @@ textarea{width:100%;border:1.5px solid #a9bac7;border-radius:12px;padding:12px;f
 .sec-t{margin-top:38px;padding-top:10px;border-top:3px solid var(--blue)}
 body.has-rep .wrap{padding-bottom:150px}
 @media (max-width:360px){.ice{font-size:14.5px}.tbl{font-size:15px}#rep{font-size:14px}}
+.cx{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:-.34em;padding:.12em 0}
