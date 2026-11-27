@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbfaf7">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="3-3 補充・多質子酸：為什麼只算第一步？質量平衡為什麼直接加？">
+<meta property="og:description" content="把 0.01 M 的 H2S 想成一兆個人來數：第二顆球只有 1 個人丟，S 原子一個都不會少。">
+<script src="line.js"></script>
+<title>3-3 補充・多質子酸：為什麼只算第一步？</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=2">
+<style>
+.ice td,.ice th{white-space:nowrap}
+.sol .ice{font-size:15.5px}
+.sol .fm,#st1 .fm{font-size:16.5px}
+#st1 .say{min-height:6.6em}
+#bt2 .btn{padding:8px 13px;font-size:16.5px}
+.stats.s4 b{font-size:19px}
+.stats b.cw{color:var(--w)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (max-width:360px){.sol .ice{font-size:14px}#bt2 .btn{padding:8px 9px;font-size:15px}}
+</style>
+</head>
+<body data-page="化學3-3補充">
+<div id="bar"></div>
+<div class="wrap" data-md>
+<a class="back" href="ch3-3.html?openExternalBrowser=1#tF">← 回 3-3 酸鹼的解離平衡</a>
+<div class="course-id">3-3 補充說明・多質子酸</div>
+<h1>多質子酸：為什麼只算第一步？質量平衡為什麼直接加？</h1>
+<p class="sub">講義 p.132～134（範例 4）。這一頁換個方式：不看濃度，改成<b>數人頭</b>。</p>
+<div class="qr"><img src="qr-ch3-3a.svg" width="136" height="136" alt="本頁網址的 QR code"><div><b>用 iPad 看更清楚</b><br>打開 iPad 相機，掃左邊的 QR code，就能換成大螢幕閱讀。</div></div>
+
+<div class="card goal">
+<b>這一頁回答兩個問題</b>
+<ul class="toc">
+<li><a href="#q1">問題 1：為什麼可以直接當成單質子酸算？</a><span>第二顆球丟得太少，加上去數字也不會變</span></li>
+<li><a href="#q2">問題 2：質量平衡為什麼可以直接那樣加？</a><span>它是在點名 S 原子，一個都不會少</span></li>
+<li><a href="#ex">範例 4 重做一次</a><span>把兩個答案放回題目裡</span></li>
+<li><a href="#tr">換你試試</a><span>5 題小測</span></li>
+</ul>
+</div>
+<p class="tip">還是有看不懂的地方，一樣按「？不懂」，最後按下方的「複製」，貼到 LINE 回報。</p>
+
+<div class="card">
+<b>先把題目換成「人數」</b>
+<p>範例 4：0.01 M 的 [[H2S]]，$K_{a1}=10^{-8}$、$K_{a2}=10^{-14}$。</p>
+<p style="margin-bottom:0">$10^{-5}$、$10^{-14}$ 這種數字很難有感覺。所以我們把這杯溶液想成裡面有 <b>一兆個（10000 億個）[[H2S]]</b>，直接數每一種粒子<b>各有幾個</b>。</p>
+</div>
+
+<div class="step" id="q1">問題 1</div>
+<h2>為什麼可以直接當成單質子酸算？</h2>
+<div data-flag="補充 問題1：人數圖（為什麼只算第一步）">
+<p>先說結論：<b>不是第二步不存在，而是第二步丟的球少到「加上去，數字也不會變」。</b></p>
+<p><b>按「下一步」，看一兆個 [[H2S]] 變成什麼：</b></p>
+</div>
+<div class="card">
+<svg class="fig" id="g1" viewBox="0 0 360 212" aria-label="一兆個硫化氫：十億個丟第一顆球，其中只有一個再丟第二顆"></svg>
+<div id="st1" data-hint></div>
+</div>
+
+<h3>換回濃度，對照課本的 x 和 y</h3>
+<div data-flag="補充 問題1：人數換回濃度、對照 x 和 y">
+<p>一兆個代表 0.01 M，所以 <b>1 個代表 $10^{-14}$ M</b>。課本把第一步丟的量叫 $x$，第二步丟的量叫 $y$：</p>
+<table class="tbl">
+<tr><th>粒子</th><th>有幾個</th><th>濃度（M）</th><th>課本寫法</th></tr>
+<tr><td>[[H2S]]</td><td class="num">9990 億</td><td>0.00999<br>≈ 0.01</td><td>$C_0-x$<br>$\approx C_0$</td></tr>
+<tr><td>[[H+]]</td><td class="num">10 億 + 1</td><td>≈ $10^{-5}$</td><td>$x+y$<br>$\approx x$</td></tr>
+<tr><td>[[HS-]]</td><td class="num">10 億 − 1</td><td>≈ $10^{-5}$</td><td>$x-y$<br>$\approx x$</td></tr>
+<tr><td>[[S^2-]]</td><td class="num">1</td><td>$10^{-14}$</td><td>$y$</td></tr>
+</table>
+<div class="key">$x$ 是 10 億個，$y$ 只有 1 個。所以 $x+y$ 和 $x-y$ <b>都還是 $x$</b>。<br>也就是說：算 $[\ce{H+}]$ 和 $[\ce{HS-}]$ 的時候，<b>有沒有第二步，答案一樣</b>。<br>「不用管第二步的二質子酸」＝「只丟一顆球的酸」＝ 單質子弱酸，所以直接用 $\sqrt{C_0K_{a1}}$。</div>
+</div>
+
+<h3>第二顆球為什麼這麼難丟？</h3>
+<div data-flag="補充 問題1：第二顆球為什麼難丟">
+<p>有兩個原因疊在一起：</p>
+<ol class="flow">
+<li><b>[[HS-]] 已經帶負電了。</b><br>球（[[H+]]）帶正電，正負會互相吸住。要從帶負電的人手上再拿走一顆球，比拿第一顆難很多。所以 $K_{a2}$ 比 $K_{a1}$ 小很多（這一題小了 100 萬倍）。</li>
+<li><b>水裡已經有第一步丟出來的一大堆球。</b><br>場上的球愈多，剛丟出去的球愈容易被接回來（勒沙特列原理：產物變多，平衡往回走）。所以第二步又被壓得更少。</li>
+</ol>
+<p>把這兩件事寫成算式，就是課本的那一行：</p>
+<div class="fm">$\begin{aligned}K_{a2}&=\dfrac{[\ce{H+}][\ce{S^2-}]}{[\ce{HS-}]}=\dfrac{(x+y)\times y}{x-y}\\[4pt]&\approx\dfrac{x\times y}{x}=y\end{aligned}$</div>
+<p>$[\ce{H+}]$ 和 $[\ce{HS-}]$ 幾乎一樣大（都是 $x$），上下約掉，只剩 $y$。</p>
+<div class="key"><b>第二步多丟的球，大約就是 $K_{a2}$ 那麼多。</b><br>這一題：第一步丟 $10^{-5}$，第二步只多 $10^{-14}$，<b>差 10 億倍</b>。</div>
+</div>
+
+<h3>怎麼判斷「可以只算第一步」？</h3>
+<div data-flag="補充 問題1：什麼時候可以只算第一步">
+<p>課本的條件是 <b>$K_{a1}\gg K_{a2}$</b>。講義 p.132 表格裡的弱酸，每一個都符合：</p>
+<table class="tbl">
+<tr><th>酸</th><th>$K_{a1}$</th><th>$K_{a2}$</th><th>差幾倍</th></tr>
+<tr><td>碳酸 [[H2CO3]]</td><td>$4.3\times10^{-7}$</td><td>$5.6\times10^{-11}$</td><td>約 8 千倍</td></tr>
+<tr><td>氫硫酸 [[H2S]]</td><td>$1.0\times10^{-7}$</td><td>$1.2\times10^{-14}$</td><td>約 800 萬倍</td></tr>
+<tr><td>磷酸 [[H3PO4]]</td><td>$7.5\times10^{-3}$</td><td>$6.2\times10^{-8}$</td><td>約 12 萬倍</td></tr>
+</table>
+<div class="key">看到<b>弱的</b>多質子酸（[[H2S]]、[[H2CO3]]、[[H3PO4]]…）問 $[\ce{H+}]$ 或 pH：<br>→ <b>只用 $K_{a1}$，當成單質子弱酸算。</b>$K_{a2}$ 留給「最後一個離子」用。</div>
+<div class="no"><b>✗ 有兩個 H，所以 $[\ce{H+}]$ 要乘 2</b><br>「手上有兩顆球」不等於「丟了兩顆球」。弱酸連第一顆都只有少數人丟，第二顆幾乎沒有人丟。</div>
+<div class="no"><b>✗ 硫酸也這樣算</b><br>[[H2SO4]] 是<b>強酸</b>：第一顆球<b>全部</b>丟掉（$K_{a1}$ 極大），第二顆的 $K_{a2}=10^{-2}$ 也不小。它不是這一頁說的「弱的多質子酸」，不能套 $\sqrt{C_0K_{a1}}$。</div>
+</div>
+
+<div class="step" id="q2">問題 2</div>
+<h2>質量平衡為什麼可以「直接加」？</h2>
+<div data-flag="補充 問題2：質量平衡是在點名 S 原子（丟球圖）">
+<p>先說結論：<b>質量平衡不是拿來「算」的公式，它是在「點名」。</b>點的是 [[H2S]] 裡面那個 <b>S 原子</b>。</p>
+<p>酸丟出去的是球（[[H+]]）。<b>S 從頭到尾都留在原來的粒子裡</b>，只是粒子換了名字：</p>
+<table class="tbl">
+<tr><th>手上還有幾顆球</th><th>名字</th><th>裡面有幾個 S</th></tr>
+<tr><td>2 顆</td><td>[[H2S]]</td><td>1 個</td></tr>
+<tr><td>1 顆</td><td>[[HS-]]</td><td>1 個</td></tr>
+<tr><td>0 顆</td><td>[[S^2-]]</td><td>1 個</td></tr>
+</table>
+<p><b>按按鈕讓它們丟球，注意最下面的「合計」有沒有變：</b></p>
+</div>
+<div class="card">
+<svg class="fig" id="g2" viewBox="0 0 360 226" aria-label="十二個硫化氫丟球：粒子換了名字，硫原子的總數一直是十二"></svg>
+<div class="btns" id="bt2" data-hint><button class="btn" id="d1">丟第 1 顆</button><button class="btn" id="d2">丟第 2 顆</button><button class="btn ghost" id="d0">重來</button></div>
+<div class="stats s4"><div>[[H2S]]<b id="n0" class="cb"></b></div><div>[[HS-]]<b id="n1" class="cw"></b></div><div>[[S^2-]]<b id="n2" class="ch"></b></div><div>合計（S）<b id="n3" class="cg"></b></div></div>
+<p class="say" id="s2" aria-live="polite"></p>
+<p class="small" style="margin:0">（這張圖把比例放大了。真的 [[H2S]] 丟球的人少非常多，但「合計不變」是一樣的。）</p>
+</div>
+<div data-flag="補充 問題2：個數相加＝濃度相加">
+<div class="key">放進去幾個 [[H2S]]，就有幾個 S。之後不管怎麼丟球，<b>三種粒子的個數加起來，永遠等於一開始放進去的個數</b>。<br>三種粒子都在同一杯水裡（體積一樣），所以「個數相加」就是「濃度相加」：</div>
+<div class="fm">$[\ce{H2S}]+[\ce{HS-}]+[\ce{S^2-}]=C_0$</div>
+<p>可以直接加，靠的是三件事：</p>
+<ol class="flow">
+<li><b>S 不會不見，也不會變多。</b>丟出去的只有球。</li>
+<li><b>有 S 的粒子只有這三種。</b>沒有第四個地方可以去。</li>
+<li><b>每個粒子裡剛好 1 個 S。</b>所以數粒子就等於數 S，前面不用乘任何數字。</li>
+</ol>
+</div>
+
+<h3>用課本的 x、y 驗算：真的是「＝」</h3>
+<div data-flag="補充 問題2：用 x、y 驗算質量平衡">
+<div class="fm">$\underbrace{(C_0-x)}_{[\ce{H2S}]}+\underbrace{(x-y)}_{[\ce{HS-}]}+\underbrace{\ y\ }_{[\ce{S^2-}]}=C_0$</div>
+<p>$-x$ 和 $+x$ 消掉，$-y$ 和 $+y$ 消掉。<b>不管 $x$、$y$ 是多少，都剛好等於 $C_0$。</b></p>
+<p>用人數再看一次：<span class="num">9990 億 ＋（10 億 − 1）＋ 1 ＝ 10000 億</span>，一個都沒少。</p>
+<div class="no"><b>✗ 前面說 $[\ce{H2S}]\approx0.01$，再加另外兩個，不就超過 0.01 了？</b><br>「≈ 0.01」是<b>為了好算才四捨五入</b>的。精確的 $[\ce{H2S}]$ 是 0.00999，少掉的 0.00001 就是變成 [[HS-]] 的那些。<br>質量平衡用的是精確值：$0.00999+0.00001=0.01$，所以它是「＝」，不是「≈」。</div>
+</div>
+
+<h3>為什麼這裡不乘 2，電荷平衡卻要乘 2？</h3>
+<div data-flag="補充 問題2：質量平衡不乘 2、電荷平衡乘 2">
+<p>規則只有一條：<b>看你在數什麼。一個粒子裡有幾個，前面就乘幾。</b></p>
+<table class="tbl">
+<tr><th></th><th>在數什麼</th><th>[[H2S]]</th><th>[[HS-]]</th><th>[[S^2-]]</th></tr>
+<tr><td><b>質量平衡</b></td><td>S 原子</td><td>1 個</td><td>1 個</td><td>1 個</td></tr>
+<tr><td><b>電荷平衡</b></td><td>負電</td><td>0 個</td><td>1 個</td><td><b class="cr">2 個</b></td></tr>
+</table>
+<div class="fm">質量：$[\ce{H2S}]+[\ce{HS-}]+[\ce{S^2-}]=C_0$<br>電荷：$[\ce{H+}]=[\ce{HS-}]+\mathbf{2}[\ce{S^2-}]+[\ce{OH-}]$</div>
+<p>回去看上面那張圖，兩個按鈕都按完之後：水裡有 <b>4 顆球</b>（4 個正電），剛好等於 [[HS-]] 2 個 × 1 ＋ [[S^2-]] 1 個 × <b>2</b>。<b>數電才要乘 2，數 S 不用。</b></p>
+</div>
+
+<h3>以後怎麼自己寫質量平衡</h3>
+<div data-flag="補充 問題2：質量平衡的寫法三步驟">
+<ol class="flow">
+<li><b>找出「不會跑掉的那一塊」</b><br>酸把球丟光之後剩下的部分：[[H2S]] 是 S，[[H2CO3]] 是 [[CO3]]，[[H3PO4]] 是 [[PO4]]。</li>
+<li><b>列出含有它的所有粒子</b><br>每丟一顆球就多一種。有 2 顆球的酸共 3 種，有 3 顆球的酸共 4 種。</li>
+<li><b>全部直接相加 ＝ 一開始的濃度 $C_0$</b><br>[[H+]]、[[OH-]] <b>不要</b>寫進去，它們裡面沒有那一塊。</li>
+</ol>
+<p>例：0.1 M 的 [[H3PO4]]（3 顆球 → 4 種粒子）</p>
+<div class="fm">$\begin{aligned}&[\ce{H3PO4}]+[\ce{H2PO4-}]\\&+[\ce{HPO4^2-}]+[\ce{PO4^3-}]=0.1\end{aligned}$</div>
+</div>
+
+<div class="step sec-t" id="ex">回到題目</div>
+<h2>範例 4 重做一次</h2>
+<p class="small">先自己想每個選項，再一步一步按開。</p>
+<div id="list"></div>
+
+<div class="step" id="tr">換你試試</div>
+<h2>不看上面，做做看</h2>
+<div class="card" id="try"></div>
+
+<div class="step">回報</div>
+<h2>還有哪裡不懂？</h2>
+<p>上面按過「不懂」的地方會自動列進去。想補充可以寫在這裡：</p>
+<textarea id="own" rows="3" placeholder="例如：為什麼 [H⁺] 和 [HS⁻] 可以上下約掉？" aria-label="補充說明"></textarea>
+<div class="btns"><button class="btn" id="copy">複製回報內容</button></div>
+<div class="msg" id="msg" aria-live="polite"></div>
+
+<a class="btn ghost next" href="ch3-3.html?openExternalBrowser=1#q-範例4">← 回 3-3 的範例 4</a>
+<div class="foot">看不懂的地方，按「不懂」再傳 LINE，或直接截圖傳。</div>
+</div>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/mhchem.min.js"></script>
+<script src="vendor/motion.js"></script>
+<script src="common.js?v=2"></script>
+<script src="ch3-3a.js?v=1"></script>
+</body>
+</html>
