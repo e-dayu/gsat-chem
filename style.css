@@ -148,7 +148,7 @@ textarea{width:100%;border:1.5px solid #a9bac7;border-radius:12px;padding:12px;f
 .toc li{padding:7px 0;border-bottom:1px dashed var(--line)}
 .toc li:last-child{border:0}
 .toc a{font-weight:700;text-decoration:none}
-.toc span{display:block;font-size:15.5px;color:var(--muted);line-height:1.5}
+.toc li>span{display:block;font-size:15.5px;color:var(--muted);line-height:1.5}
 .flow{list-style:none;padding:0;margin:10px 0;counter-reset:f}
 .flow li{position:relative;padding:8px 0 8px 40px;border-bottom:1px dashed var(--line);counter-increment:f}
 .flow li:last-child{border:0}
@@ -182,7 +182,7 @@ textarea{width:100%;border:1.5px solid #a9bac7;border-radius:12px;padding:12px;f
 .tbl{width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.55;margin:10px 0}
 .tbl th,.tbl td{padding:7px 5px;border-bottom:1px dashed var(--line);text-align:left;vertical-align:top}
 .tbl th{font-size:14.5px;color:var(--muted);font-weight:700}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips{position:relative;display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .chips button{--d:4px;--e:#8fb6cd;min-height:46px;border:2px solid var(--blue);background:linear-gradient(#fff,#e3f0f8);color:var(--blue);font-weight:700;border-radius:12px;font-size:16.5px;padding:4px 12px;box-shadow:0 var(--d) 0 var(--e),0 7px 10px rgba(8,63,94,.16)}
 .chips button:active{transform:translateY(var(--d));box-shadow:0 0 0 var(--e)}
 .chips button.on{background:var(--blue);color:#fff;transform:translateY(var(--d));box-shadow:inset 0 3px 6px rgba(0,0,0,.35)}
@@ -193,3 +193,4 @@ textarea{width:100%;border:1.5px solid #a9bac7;border-radius:12px;padding:12px;f
 body.has-rep .wrap{padding-bottom:150px}
 @media (max-width:360px){.ice{font-size:14.5px}.tbl{font-size:15px}#rep{font-size:14px}}
 .cx{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:-.34em;padding:.12em 0}
+.tbl td .cx{max-width:min(50vw,300px)}
