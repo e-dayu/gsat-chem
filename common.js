@@ -40,20 +40,25 @@ $$('[data-hint]').forEach(hint);
 $$('[data-for]').forEach(b => b.onclick = () => { const i = $('#' + b.dataset.for); i.value = +i.value + +b.dataset.d; i.dispatchEvent(new Event('input')); });
 const onOnly = (box, b) => $$('button', box).forEach(e => e.classList.toggle('on', e === b));
 
-// ── 回報：把「看不懂」的地方記下來，複製或直接開 LINE ──
+// ── 回報：把「看不懂」的地方記下來，複製後貼到 LINE；回報列可收起成右下角的掛耳 ──
 const Rep = (() => {
   const KEY = 'chem-flag:' + PAGE;
   let st = {}; try { st = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { /* 無痕模式 */ }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { /* 無痕模式 */ } };
-  const bar = h('div', '', '<span></span><button class="btn" id="rep-copy">複製</button><button class="btn line" id="rep-line">傳 LINE</button>', document.body);
+  const bar = h('div', '', '<span></span><button class="btn" id="rep-copy">複製</button><button class="btn ghost" id="rep-hide" aria-label="收起回報列">收起 ▾</button>', document.body);
   bar.id = 'rep'; bar.hidden = true;
+  // 收起後只留右下角一個掛耳，按一下再打開
+  const tab = h('button', '', '', document.body); tab.id = 'rep-tab'; tab.type = 'button'; tab.hidden = true;
+  const MK = 'chem-rep-min'; let min = false; try { min = localStorage.getItem(MK) === '1'; } catch (e) { /* 無痕模式 */ }
+  const setMin = v => { min = v; try { localStorage.setItem(MK, v ? '1' : '0'); } catch (e) { /* 無痕模式 */ } draw(); };
   const text = () => {
     const ks = Object.keys(st), own = $('#own') ? $('#own').value.trim() : '';
     return `【${PAGE} 看不懂回報】\n${ks.length ? ks.map((k, i) => `${i + 1}. ${k}`).join('\n') : '（沒有標記）'}${own ? '\n補充：' + own : ''}`;
   };
   const draw = () => {
-    const n = Object.keys(st).length; bar.hidden = !n; document.body.classList.toggle('has-rep', !!n);
-    $('span', bar).innerHTML = `標了 <b>${n}</b> 處不懂<br>傳回 LINE，再教你一次`;
+    const n = Object.keys(st).length; bar.hidden = !n || min; tab.hidden = !n || !min; document.body.classList.toggle('has-rep', !!n && !min);
+    $('span', bar).innerHTML = `標了 <b>${n}</b> 處不懂<br>按複製，貼到 LINE 傳回來`;
+    tab.innerHTML = `？不懂 <b>${n}</b> ▴`; tab.setAttribute('aria-label', `打開回報列，已標 ${n} 處不懂`);
   };
   const copy = async msg => {
     const t = text(); let ok = false;
@@ -65,7 +70,7 @@ const Rep = (() => {
     if (!msg) setTimeout(draw, 2600);
   };
   const line = () => { location.href = 'https://line.me/R/share?text=' + encodeURIComponent(text()); };
-  $('#rep-copy').onclick = () => copy(); $('#rep-line').onclick = line;
+  $('#rep-copy').onclick = () => copy(); $('#rep-hide').onclick = () => setMin(true); tab.onclick = () => setMin(false);
   // 在某個元素下面加一顆「不懂」按鈕
   const flag = (parent, key, label = '？這步不懂') => {
     const b = h('button', 'flag' + (st[key] ? ' on' : ''), st[key] ? '✓ 已標記不懂' : label, parent);
