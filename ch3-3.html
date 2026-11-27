@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbfaf7">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="3-3 酸鹼的解離平衡・解題教學">
+<meta property="og:description" content="強酸把球全部丟掉，弱酸只有少數丟：一張三行表就能算出 pH、解離度和 Ka。">
+<script src="line.js"></script>
+<title>3-3 酸鹼的解離平衡・解題教學</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=1">
+<style>
+.ice td,.ice th{white-space:nowrap}
+.sol .ice{font-size:15.5px}
+.sol .fm,#st3 .fm{font-size:16.5px}
+.mini-fig{display:block;width:100%;max-width:330px;height:auto;margin:6px auto}
+.stats.s4 b{font-size:17px}
+@media (max-width:360px){.stats.s4 b{font-size:15px}.sol .ice{font-size:14px}}
+</style>
+</head>
+<body data-page="化學3-3">
+<div id="bar"></div>
+<div class="wrap" data-md>
+<a class="back" href="index.html?openExternalBrowser=1">← 回課程首頁</a>
+<div class="course-id">選修化學III 第 3 章 酸鹼反應</div>
+<h1>3-3 酸鹼的解離平衡・解題教學</h1>
+<p class="sub">講義 p.123～135。這一節開始要<b>算</b>了，但其實只有一張「三行表」反覆在用。</p>
+<div class="qr"><img src="qr-ch3-3.svg" width="136" height="136" alt="本頁網址的 QR code"><div><b>用 iPad 看更清楚</b><br>打開 iPad 相機，掃左邊的 QR code，就能換成大螢幕閱讀。</div></div>
+
+<div class="card goal">
+<b>這一節的題目有六種</b>
+<ul class="toc">
+<li><a href="#tA">題型 A：溫度變了，中性還是 pH 7 嗎？</a><span>Kw 跟著溫度變；pH 的定義不會變</span></li>
+<li><a href="#tB">題型 B：強酸和弱酸差在哪？</a><span>球全部丟掉，還是只有少數丟</span></li>
+<li><a href="#tC">題型 C：弱酸、弱鹼的 pH 和解離度</a><span>三行表 → 兩個公式</span></li>
+<li><a href="#tD">題型 D：加水稀釋會怎樣？</a><span>解離度變大，酸性卻變弱</span></li>
+<li><a href="#tE">題型 E：倒過來求 Ka、比誰比較強</a><span>不管題目給什麼，都換成 Ka 再比</span></li>
+<li><a href="#tF">題型 F：多質子酸裡每種粒子有多少</a><span>[H⁺] 看 Ka1，最後一個離子看 Ka2</span></li>
+<li><a href="#tG">課本題目逐題詳解</a><span>範例 1～4、類題、EZ 核心試、單元練習 1～6</span></li>
+</ul>
+</div>
+<p class="tip">每一步下面都有「？這步不懂」。按下去，最後按「複製」或「傳 LINE」回報。</p>
+
+<div class="card">
+<b>先備：log 小抄（這一節一直用）</b>
+<table class="tbl">
+<tr><th>要做的事</th><th>怎麼算</th><th>例子</th></tr>
+<tr><td>$[\ce{H+}]$ → pH</td><td>$a\times10^{-n}$ 的 pH $=n-\log a$</td><td>$2\times10^{-7}$ → $7-0.3=6.7$</td></tr>
+<tr><td>pH → $[\ce{H+}]$</td><td>拆成「整數 − 小數」</td><td>pH 2.7 $=3-0.3$ → $2\times10^{-3}$</td></tr>
+<tr><td>鹼：先算 pOH</td><td>pH $=$ p$K_w-$ pOH（25 °C 是 14）</td><td>pOH 2.9 → pH 11.1</td></tr>
+</table>
+<p class="small" style="margin:0">常用：$\log 2=0.3$、$\log 5=0.7$。所以 $10^{0.3}=2$、$10^{0.7}=5$。</p>
+</div>
+
+<div class="step" id="tA">題型 A</div>
+<h2>溫度變了，中性還是 pH 7 嗎？</h2>
+<div data-flag="3-3 觀念：Kw 與溫度、中性不一定是 pH 7">
+<p>3-2 說過水是兩性的：水分子之間<b>自己也會互相傳球</b>，只是非常少。</p>
+<div class="fm">$\ce{H2O <=> H+ + OH-}$<br>$K_w=[\ce{H+}][\ce{OH-}]$</div>
+<p>這個反應要<b>吸熱</b>。所以<b>溫度愈高，傳球的愈多，$K_w$ 愈大</b>。25 °C 時剛好是 $10^{-14}$。</p>
+<div class="key">會變的：<b>$K_w$</b>、<b>中性的 pH</b>（只有 25 °C 才是 7）。<br>不會變的：<b>pH $=-\log[\ce{H+}]$ 這個定義</b>；<b>中性就是 $[\ce{H+}]=[\ce{OH-}]$</b>。</div>
+<p><b>拉動溫度，看「中性」那條線跑到哪裡：</b></p>
+</div>
+<div class="card">
+<svg class="fig" id="g1" viewBox="0 0 360 150" aria-label="pH 數線：溫度改變時，中性的位置會移動"></svg>
+<div class="sl" data-hint><output id="t1-o"></output><button data-for="t1" data-d="-5" aria-label="降溫">−</button><input id="t1" type="range" min="0" max="100" step="5" value="25" aria-label="溫度"><button data-for="t1" data-d="5" aria-label="升溫">+</button></div>
+<div class="stats"><div>$K_w$<b id="kw1"></b></div><div>中性的 pH<b id="n1" class="cg"></b></div><div>pH 7 的溶液<b id="v1"></b></div></div>
+<p class="say" id="s1" aria-live="polite"></p>
+</div>
+<ol class="flow">
+<li><b>題目給新的 $K_w$ → 先算「這個溫度的中性 pH」</b><br>中性時 $[\ce{H+}]=[\ce{OH-}]=\sqrt{K_w}$，所以中性的 pH $=\dfrac{\text{p}K_w}{2}$。</li>
+<li><b>要判斷酸鹼性 → 和「這個溫度的中性 pH」比</b>，不是和 7 比。<br>比中性小 → 酸性；比中性大 → 鹼性。</li>
+<li><b>給 pH 問 $[\ce{H+}]$ → 直接用定義</b>，和溫度無關。<br><b>問 $[\ce{OH-}]$ → 要用那個溫度的 $K_w$ 去除。</b></li>
+</ol>
+<div class="no"><b>✗ 熱水的 pH 小於 7，所以熱水是酸性</b><br><b>純水永遠是中性</b>：它的 [[H+]] 和 [[OH-]] 是同時、一樣多地產生的。只是兩個都變多了，pH 數字變小而已。</div>
+<div class="no"><b>✗ 溫度不同，pH = 1 的 $[\ce{H+}]$ 也不同</b><br>pH = 1 就是 $[\ce{H+}]=10^{-1}$ M，這是<b>定義</b>。不同的是 $[\ce{OH-}]=K_w\div0.1$，因為 $K_w$ 不同。</div>
+
+<div class="step" id="tB">題型 B</div>
+<h2>強酸和弱酸差在哪？</h2>
+<div data-flag="3-3 觀念：強酸全部解離、弱酸少數解離">
+<p>酸＝手上有球（[[H+]]）要傳出去的人。<b class="cr">強酸：每一個都把球丟掉。</b><b class="cb">弱酸：只有少數幾個丟，大部分還抱著。</b></p>
+<p><b>按「放進水裡」比比看（兩邊都是 10 個）：</b></p>
+</div>
+<div class="card">
+<svg class="fig" id="g2" viewBox="0 0 360 196" aria-label="強酸十個全部解離，弱酸十個只有一個解離"></svg>
+<div class="btns" data-hint><button class="btn" id="p2">▶ 放進水裡</button><button class="btn ghost" id="r2">重來</button></div>
+<p class="say" id="s2" aria-live="polite"></p>
+</div>
+<table class="tbl">
+<tr><th></th><th>強酸（強鹼）</th><th>弱酸（弱鹼）</th></tr>
+<tr><td>有哪些</td><td>[[HCl]]、[[HBr]]、[[HI]]、[[HNO3]]、[[H2SO4]]、[[HClO4]]<br>[[NaOH]]、[[KOH]]、[[Ca(OH)2]]、[[Ba(OH)2]]</td><td>其他幾乎都是：[[CH3COOH]]、[[HF]]、[[HCN]]、[[H2CO3]]、[[H2S]]…<br>[[NH3]]</td></tr>
+<tr><td>箭頭</td><td>→（全部）</td><td>⇌（少數）</td></tr>
+<tr><td>解離度 $\alpha$</td><td>≈ 100%</td><td>很小，常常不到 5%</td></tr>
+<tr><td>$[\ce{H+}]$ 怎麼算</td><td><b>直接等於濃度</b><br>0.01 M [[HCl]] → $[\ce{H+}]=10^{-2}$，pH 2</td><td><b>要用 $K_a$ 算</b>（題型 C）</td></tr>
+</table>
+<div class="key"><b>解離度 $\alpha$</b>＝丟球的人佔全部的幾分之幾（解離掉的 ÷ 一開始的）。<br><b>$K_a$</b>＝這個酸「多愛丟球」的分數。$K_a$ 愈大，酸愈強。<b>$K_a$ 只跟「是哪一種酸」和「溫度」有關</b>，加水、加東西都不會變。</div>
+
+<div class="step" id="tC">題型 C</div>
+<h2>弱酸的 pH 和解離度：一張三行表</h2>
+<div data-flag="3-3 觀念：弱酸三行表與公式">
+<p>弱酸的題目<b>全部</b>用同一張表：<b>初始、反應、平衡</b>。先用一個好算的例子走一遍：</p>
+<p><b>0.1 M 的弱酸 HA，$K_a=10^{-5}$。求 $[\ce{H+}]$、pH、解離度。</b></p>
+</div>
+<div class="card" id="st3"></div>
+<div class="key">$[\ce{H+}]=\sqrt{C_0\times K_a}$　　　$\alpha=\dfrac{[\ce{H+}]}{C_0}=\sqrt{\dfrac{K_a}{C_0}}$<br>（$C_0$ 是弱酸一開始的濃度。公式忘了就重列三行表。）</div>
+<h3>弱鹼：一模一樣，只是把 [[H+]] 換成 [[OH-]]</h3>
+<div data-flag="3-3 觀念：弱鹼算法">
+<div class="fm">$\ce{NH3 + H2O <=> NH4+ + OH-}$<br>$[\ce{OH-}]=\sqrt{C_0\times K_b}$</div>
+<p>算出來的是 <b>$[\ce{OH-}]$</b>，所以得到的是 <b>pOH</b>。最後記得 pH $=14-$ pOH。</p>
+<div class="no"><b>✗ 把 pOH 當成 pH 寫上去</b><br>鹼的 pH 一定<b>大於 7</b>。如果算出氨水的「pH = 2.9」，那個其實是 pOH，pH 是 $14-2.9=11.1$。</div>
+</div>
+<h3>溶液裡誰多誰少？</h3>
+<div data-flag="3-3 觀念：弱酸溶液的粒子濃度大小與兩個平衡式">
+<p>看三行表的最後一行就知道：抱著球的 HA 最多（$C_0-x$），丟出來的 [[H+]] 和 [[A-]] 都是 $x$，很少。</p>
+<div class="key">弱酸：$[\ce{HA}]\gg[\ce{H+}]&gt;[\ce{A-}]$<br>弱鹼：$[\ce{NH3}]\gg[\ce{OH-}]&gt;[\ce{NH4+}]$</div>
+<p>為什麼 [[H+]] 比 [[A-]] 多一點點？因為<b>水自己也會丟出一點點 [[H+]]</b>。（弱鹼同理：水也給了一點點 [[OH-]]。）</p>
+<table class="tbl">
+<tr><th>題目常考的兩個等式</th><th>意思</th></tr>
+<tr><td><b>質量平衡</b><br>$C_0=[\ce{HA}]+[\ce{A-}]$</td><td>A 不會不見：不是還抱著球（HA），就是丟了球（[[A-]]）。</td></tr>
+<tr><td><b>電荷平衡</b><br>$[\ce{H+}]=[\ce{A-}]+[\ce{OH-}]$</td><td>溶液不帶電：正電的總數 ＝ 負電的總數。<br>把<b>所有</b>正離子放左邊、<b>所有</b>負離子放右邊。</td></tr>
+</table>
+</div>
+
+<div class="step" id="tD">題型 D</div>
+<h2>加水稀釋：解離度變大，酸性卻變弱</h2>
+<div data-flag="3-3 觀念：稀釋後 α 變大但 [H+] 變小">
+<p>這是最容易搞混的地方。<b>把濃度往右拉（愈右愈稀），看兩條長條怎麼變：</b></p>
+</div>
+<div class="card">
+<svg class="fig" id="g4" viewBox="0 0 360 150" aria-label="弱酸稀釋時，解離度變大而氫離子濃度變小"></svg>
+<div class="sl" data-hint><output id="d4-o"></output><button data-for="d4" data-d="-0.25" aria-label="變濃">−</button><input id="d4" type="range" min="0" max="3" step="0.25" value="0" aria-label="稀釋程度"><button data-for="d4" data-d="0.25" aria-label="變稀">+</button></div>
+<div class="stats s4"><div>濃度 $C_0$<b id="c4"></b></div><div>解離度 $\alpha$<b id="a4" class="cg"></b></div><div>$[\ce{H+}]$<b id="h4" class="cr"></b></div><div>pH<b id="ph4"></b></div></div>
+<p class="say" id="s4" aria-live="polite"></p>
+</div>
+<div class="key">弱酸加水稀釋：<br>$C_0$ <b>↓</b>　$K_a$ <b>不變</b>　$\alpha$ <b class="cg">↑</b>　$[\ce{H+}]$ <b class="cr">↓</b>　pH <b>↑</b>（往 7 靠近）</div>
+<p><b>為什麼兩個方向相反？</b><br>解離度是「<b>比例</b>」：水變多，丟出去的球和 [[A-]] 不容易再碰到、接不回來，所以丟球的<b>比例</b>變高。<br>$[\ce{H+}]$ 是「<b>每公升有幾顆球</b>」：雖然多丟了一些，可是水多了更多，平均下來還是變稀。</p>
+<div class="no"><b>✗ 弱酸稀釋 100 倍，pH 加 2</b><br>加 2 的是<b>強酸</b>（球早就全丟了，只會被沖淡）。弱酸邊稀釋邊多丟一點球來補，$[\ce{H+}]=\sqrt{C_0K_a}$：$C_0$ 變 $\frac1{100}$，$[\ce{H+}]$ 只變 $\frac1{10}$，<b>pH 只加 1</b>。</div>
+
+<div class="step" id="tE">題型 E</div>
+<h2>倒過來求 $K_a$、比誰比較強</h2>
+<div data-flag="3-3 觀念：由 pH 或解離度求 Ka、比較強弱">
+<p>題目不給 $K_a$，改給 pH 或解離度，要你求 $K_a$ 或比強弱。<b>還是那張三行表，只是 $x$ 已經知道了。</b></p>
+<table class="tbl">
+<tr><th>題目給</th><th>先變成 $x$</th><th>再算 $K_a$（或 $K_b$）</th></tr>
+<tr><td>pH</td><td>$x=[\ce{H+}]=10^{-\text{pH}}$</td><td rowspan="3">$K=\dfrac{x^2}{C_0}$</td></tr>
+<tr><td>鹼的 pH</td><td>先算 pOH，$x=[\ce{OH-}]$</td></tr>
+<tr><td>解離度 $\alpha$</td><td>$x=C_0\times\alpha$</td></tr>
+</table>
+<div class="key">比酸的強弱：<b>全部換成 $K_a$ 再比</b>最保險。<br>如果<b>濃度都一樣</b>，直接比 $[\ce{H+}]$ 或比 $\alpha$ 也可以（愈大愈強）。</div>
+<div class="no"><b>✗ 濃度不一樣，就直接比解離度</b><br>同一個酸愈稀，解離度本來就愈大（題型 D）。濃度不同時，解離度大不代表酸比較強，一定要換成 $K_a=C_0\alpha^2$。</div>
+</div>
+
+<div class="step" id="tF">題型 F</div>
+<h2>多質子酸：每種粒子有多少？</h2>
+<div data-flag="3-3 觀念：多質子酸各粒子濃度">
+<p>手上有兩顆球的酸（例如 [[H2S]]），球是<b>一顆一顆</b>丟的，而且<b>第二顆比第一顆難丟非常多</b>（$K_{a1}\gg K_{a2}$）。</p>
+<div class="fm">第 1 顆：$\ce{H2A <=> H+ + HA-}\quad K_{a1}$<br>第 2 顆：$\ce{HA- <=> H+ + A^2-}\quad K_{a2}$</div>
+<p>用好算的數字走一遍：<b>0.1 M 的 [[H2A]]，$K_{a1}=10^{-7}$，$K_{a2}=10^{-11}$。</b></p>
+<table class="tbl">
+<tr><th>粒子</th><th>濃度</th><th>怎麼來的</th></tr>
+<tr><td>[[H2A]]</td><td>≈ 0.1</td><td>幾乎都還抱著球</td></tr>
+<tr><td>[[H+]]</td><td>$10^{-4}$</td><td rowspan="2">只看第一步，當成單質子弱酸：$\sqrt{C_0K_{a1}}=\sqrt{0.1\times10^{-7}}$</td></tr>
+<tr><td>[[HA-]]</td><td>$10^{-4}$</td></tr>
+<tr><td>[[A^2-]]</td><td>$10^{-11}$</td><td><b>直接等於 $K_{a2}$</b>（下面說明）</td></tr>
+</table>
+<p><b>為什麼 $[\ce{A^2-}]=K_{a2}$？</b>第二步丟的球太少，$[\ce{H+}]$ 和 $[\ce{HA-}]$ 幾乎一樣大，在 $K_{a2}$ 的式子裡<b>上下約掉</b>：</p>
+<div class="fm">$K_{a2}=\dfrac{[\ce{H+}][\ce{A^2-}]}{[\ce{HA-}]}\approx[\ce{A^2-}]$</div>
+<div class="key">① $[\ce{H+}]\approx[\ce{HA-}]=\sqrt{C_0K_{a1}}$　② $[\ce{A^2-}]\approx K_{a2}$（和濃度無關）<br>③ 大小：$[\ce{H2A}]\gg[\ce{H+}]&gt;[\ce{HA-}]\gg[\ce{A^2-}]$</div>
+<p><b>質量平衡</b>：A 的三種樣子全部加起來，<b>不用</b>乘 2。</p>
+<div class="fm">$C_0=[\ce{H2A}]+[\ce{HA-}]+[\ce{A^2-}]$</div>
+<p><b>電荷平衡</b>：[[A^2-]] 一個帶<b>兩個</b>負電，要算兩份，所以<b>乘 2</b>。</p>
+<div class="fm">$[\ce{H+}]=[\ce{HA-}]+\mathbf{2}[\ce{A^2-}]+[\ce{OH-}]$</div>
+<div class="no"><b>✗ 電荷平衡忘了乘 2</b><br>電荷平衡是在數「電」不是數「離子」。帶 $2-$ 的離子，濃度前面要乘 2。</div>
+</div>
+
+<div class="step sec-t" id="tG">課本題目</div>
+<h2>逐題詳解</h2>
+<p class="small">題目請對照講義。先自己做，再一步一步按開來看。講義這幾頁沒有附答案，如果和老師給的答案不一樣，請按「整題看不懂」回報。</p>
+<div class="jump" id="jump"></div>
+<div id="list"></div>
+
+<div class="step">換你試試</div>
+<h2>不看上面，做做看</h2>
+<div class="card" id="try"></div>
+
+<div class="step">回報</div>
+<h2>還有哪裡不懂？</h2>
+<p>上面按過「不懂」的地方會自動列進去。想補充可以寫在這裡：</p>
+<textarea id="own" rows="3" placeholder="例如：為什麼稀釋後解離度變大，pH 卻變大？" aria-label="補充說明"></textarea>
+<div class="btns"><button class="btn" id="copy">複製回報內容</button><button class="btn ghost" id="toline">直接開 LINE 傳</button></div>
+<div class="msg" id="msg" aria-live="polite"></div>
+
+<a class="btn ghost next" href="ch3-4.html?openExternalBrowser=1">下一節：3-4 鹽類 →</a>
+<div class="foot">看不懂的地方，按「不懂」再傳 LINE，或直接截圖傳。</div>
+</div>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/mhchem.min.js"></script>
+<script src="vendor/motion.js"></script>
+<script src="common.js?v=1"></script>
+<script src="ch3-3.js?v=1"></script>
+</body>
+</html>
