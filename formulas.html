@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbfaf7">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="第 3 章 酸鹼反應・公式總整理">
+<meta property="og:description" content="考前一頁看完：命名、布-洛、解離平衡、鹽類、緩衝、滴定的公式和要背的表。可以遮起來自己考自己。">
+<script src="line.js"></script>
+<title>第 3 章 酸鹼反應・公式總整理</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=2">
+<style>
+body{font-size:16px;line-height:1.6}
+.wrap{max-width:1500px;padding:14px 12px 90px}
+h1{font-size:24px}
+.sheet{columns:330px;column-gap:12px}
+.sheet h2{column-span:all;font-size:17px;margin:16px 0 8px;padding:5px 12px;border-radius:10px;background:var(--blue);color:#fff}
+.sheet h2 small{font-weight:400;opacity:.85;font-size:13.5px;margin-left:6px}
+.c{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin:0 0 10px}
+.c h3{margin:0 0 4px;font-size:15.5px;color:var(--blue);line-height:1.4}
+.c p{margin:3px 0}
+.c ul{margin:2px 0;padding-left:19px}
+.c .f{text-align:center;margin:5px 0;padding:5px 4px;background:var(--good-bg);border-radius:8px;overflow-x:auto;overflow-y:hidden}
+.c .x{background:var(--red-bg);border-left:4px solid var(--red);padding:3px 8px;margin:5px 0;font-size:14.5px}
+.c .n{color:var(--muted);font-size:14px}
+.t{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.45;margin:4px 0}
+.t th,.t td{padding:3px 4px;border-bottom:1px dashed var(--line);text-align:left;vertical-align:top}
+.t th{font-size:13px;color:var(--muted)}
+.t tr:last-child td{border-bottom:0}
+.first{border:2px solid var(--blue);background:var(--blue-light)}
+i.k{font-style:normal;font-weight:700;border-radius:5px;padding:0 2px}
+body.test i.k:not(.show){background:#f3d27a;color:transparent;cursor:pointer;outline:1px solid #c98a1b}
+body.test i.k:not(.show) *{color:transparent!important;border-color:transparent!important}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.tools .btn{padding:8px 14px;font-size:16px;min-height:44px}
+a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.cx{vertical-align:middle}
+@media (max-width:520px){.wrap{padding:12px 8px 90px}}
+@media print{
+ @page{size:A4 landscape;margin:8mm}
+ html,body{background:#fff}
+ body{font-size:8.6pt;line-height:1.42}
+ .wrap{max-width:none;padding:0}
+ .noprint,#bar,#rep,#rep-tab{display:none!important}
+ h1{font-size:14pt;margin:0}
+ .sub{font-size:8.5pt;margin:0 0 4px}
+ .sheet{columns:3;column-gap:4mm}
+ .sheet h2{column-span:none;break-after:avoid;break-inside:avoid;font-size:9.5pt;margin:0 0 4px;padding:2px 8px;border-radius:5px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .sheet h2 small{font-size:8pt}
+ .c{padding:4px 6px;margin:0 0 4px;border-radius:6px}
+ .c h3{font-size:9pt;margin:0 0 1px}
+ .c .f,.c .x,.first{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .c .f{margin:2px 0;padding:2px}
+ .c .x{font-size:8pt;margin:2px 0;padding:1px 5px}
+ .c .n{font-size:7.8pt}
+ .t{font-size:8pt;margin:1px 0}
+ .t th{font-size:7.4pt}
+ .t th,.t td{padding:1px 3px}
+ .c p{margin:1px 0}
+}
+</style>
+</head>
+<body data-page="化學公式">
+<div id="bar"></div>
+<div class="wrap" data-md>
+<a class="back noprint" href="index.html?openExternalBrowser=1">← 回課程首頁</a>
+<h1>第 3 章 酸鹼反應・公式總整理</h1>
+<p class="sub">選修化學III・講義 p.108～179 的公式和要背的表，照 3-1 到 3-6 排。<span class="noprint">手機<b>打橫</b>會變成兩欄，比較好對照。</span></p>
+<div class="tools noprint" id="tools">
+<button class="btn" id="tg">遮起來考自己</button>
+<button class="btn ghost" id="rs" hidden>全部重新遮住</button>
+<a class="btn ghost" href="formulas.pdf" download="化學第3章_公式總整理.pdf">下載 PDF（A4 橫式）</a>
+</div>
+<p class="tip noprint" id="tt" hidden>黃色蓋住的是重點。<b>先在心裡說出答案，再點一下打開</b>。說不出來的，就是考前要再看的。</p>
+
+<div class="sheet">
+
+<div class="c first">
+<h3>★ 計算題第一步：現在瓶子裡有什麼？</h3>
+<table class="t">
+<tr><th>瓶子裡有</th><th>用哪一條</th></tr>
+<tr><td>只有強酸（強鹼）</td><td><i class="k">$[\ce{H+}]=C_0$</i>（鹼：$[\ce{OH-}]$）</td></tr>
+<tr><td>只有弱酸 HA</td><td><i class="k">$[\ce{H+}]=\sqrt{C_0K_a}$</i></td></tr>
+<tr><td>只有弱鹼</td><td><i class="k">$[\ce{OH-}]=\sqrt{C_0K_b}$</i></td></tr>
+<tr><td>弱酸 ＋ 它的鹽（緩衝）</td><td><i class="k">$[\ce{H+}]=K_a\times\dfrac{n_{\ce{HA}}}{n_{\ce{A-}}}$</i></td></tr>
+<tr><td>只有弱酸的鹽 [[A-]]</td><td><i class="k">$[\ce{OH-}]=\sqrt{C_s\times\dfrac{K_w}{K_a}}$</i></td></tr>
+<tr><td>只有弱鹼的鹽 [[NH4+]]</td><td><i class="k">$[\ce{H+}]=\sqrt{C_s\times\dfrac{K_w}{K_b}}$</i></td></tr>
+<tr><td>強酸強鹼混合，有剩</td><td><i class="k">剩下的 mol ÷ 總體積</i></td></tr>
+</table>
+<p class="n">混合題先算 mol、讓酸鹼反應完，再看剩下什麼。</p>
+</div>
+
+<div class="c">
+<h3>log 小抄</h3>
+<p>$\text{pH}=-\log[\ce{H+}]$；$[\ce{H+}]=a\times10^{-n}$ → pH $=$ <i class="k">$n-\log a$</i></p>
+<p>$\log2=0.3$　$\log5=0.7$　$\log7\approx0.8$（題目會給）</p>
+<p>鹼：先算 pOH，<i class="k">pH $=$ p$K_w-$ pOH</i>（25 °C 是 14）</p>
+</div>
+
+<h2>3-1 酸與鹼的命名 <small>p.108～112</small></h2>
+
+<div class="c">
+<h3>非含氧酸</h3>
+<p>氣體：<i class="k">某化氫</i>　水溶液：<i class="k">氫某酸</i></p>
+<p>[[HCl]] 氯化氫 → 氫氯酸（鹽酸）；[[H2S]] 硫化氫 → 氫硫酸；[[HCN]] 氰化氫 → 氫氰酸；[[HF]] 氫氟酸</p>
+</div>
+
+<div class="c">
+<h3>含氧酸：和「某酸」比 O 的數目</h3>
+<p>多 1 個 O：<i class="k">過</i>　少 1 個：<i class="k">亞</i>　少 2 個：<i class="k">次</i></p>
+<table class="t">
+<tr><th></th><th>過某酸</th><th>某酸</th><th>亞某酸</th><th>次某酸</th></tr>
+<tr><td>氯</td><td>[[HClO4]]</td><td>[[HClO3]]</td><td>[[HClO2]]</td><td>[[HClO]]</td></tr>
+<tr><td>硫</td><td></td><td>[[H2SO4]]</td><td>[[H2SO3]]</td><td></td></tr>
+<tr><td>氮</td><td></td><td>[[HNO3]] 硝酸</td><td>[[HNO2]]</td><td></td></tr>
+<tr><td>磷</td><td></td><td>[[H3PO4]]</td><td>[[H3PO3]] 異亞磷酸</td><td>[[H3PO2]] 異次磷酸</td></tr>
+<tr><td>錳</td><td>[[HMnO4]]</td><td>[[H2MnO4]]</td><td></td><td></td></tr>
+</table>
+<p class="n">碳酸 [[H2CO3]]、鉻酸 [[H2CrO4]]、二鉻酸 [[H2Cr2O7]]、草酸（乙二酸）[[H2C2O4]]</p>
+</div>
+
+<div class="c">
+<h3>幾質子酸：只數「接在 O 上的 H」</h3>
+<table class="t">
+<tr><td>[[H3PO4]]</td><td><i class="k">三</i>質子酸</td><td>[[H3PO3]]</td><td><i class="k">二</i>質子酸</td></tr>
+<tr><td>[[H3PO2]]</td><td><i class="k">單</i>質子酸</td><td>[[H3BO3]] 硼酸</td><td><i class="k">單</i>質子弱酸</td></tr>
+<tr><td>[[CH3COOH]]</td><td><i class="k">單</i>質子酸</td><td>[[H2C2O4]]</td><td>二質子酸</td></tr>
+</table>
+<p class="n">有機酸只有 –COOH 上的 H 會掉。</p>
+<div class="x">✗ 看化學式有幾個 H 就說幾質子酸</div>
+</div>
+
+<div class="c">
+<h3>鹼的命名</h3>
+<p>氫氧化某：[[NaOH]]、[[Ca(OH)2]]。金屬有兩種價數：高的「氫氧化某」，低的「氫氧化<i class="k">亞</i>某」，或寫羅馬數字。</p>
+<p>[[Fe(OH)3]] 氫氧化鐵＝氫氧化鐵(III)；[[Fe(OH)2]] <i class="k">氫氧化亞鐵</i>＝氫氧化鐵(II)</p>
+<p class="n">一元鹼：[[NaOH]]、[[KOH]]、[[NH3]]　二元：[[Ca(OH)2]]、[[Mg(OH)2]]　三元：[[Al(OH)3]]</p>
+</div>
+
+<h2>3-2 布-洛酸鹼學說 <small>p.113～121</small></h2>
+
+<div class="c">
+<h3>三種學說</h3>
+<table class="t">
+<tr><th></th><th>酸</th><th>鹼</th><th>適用</th></tr>
+<tr><td>阿瑞尼斯</td><td>解離出 [[H+]]</td><td>解離出 [[OH-]]</td><td>只有水溶液</td></tr>
+<tr><td>布-洛</td><td><i class="k">給 [[H+]]</i></td><td><i class="k">接 [[H+]]</i></td><td>都可以</td></tr>
+<tr><td>路易斯（補充）</td><td>接電子對</td><td>給電子對</td><td>都可以</td></tr>
+</table>
+</div>
+
+<div class="c">
+<h3>共軛酸鹼對：只差一個 [[H+]]</h3>
+<p>寫共軛鹼：<i class="k">拿掉一個 H，電荷 −1</i></p>
+<p>寫共軛酸：<i class="k">加上一個 H，電荷 +1</i></p>
+<p>[[NH2-]] ← [[NH3]] → [[NH4+]]　　[[OH-]] ← [[H2O]] → [[H3O+]]</p>
+<p><b>兩性物質</b>（能給也能接）：<i class="k">[[H2O]]、[[HCO3-]]</i>、[[HS-]]、[[H2PO4-]]、[[HPO4^2-]]</p>
+<div class="x">✗ [[H2CO3]] 的共軛鹼寫成 [[CO3^2-]]（一次只能差一個 H）</div>
+</div>
+
+<div class="c">
+<h3>強弱與反應方向</h3>
+<p>酸愈強 → 共軛鹼愈<i class="k">弱</i>；鹼愈強 → 共軛酸愈<i class="k">弱</i></p>
+<div class="f">強酸 ＋ 強鹼 → 弱酸 ＋ 弱鹼　（$K$ <i class="k">$&gt;1$</i>）</div>
+<p>反應往<i class="k">弱酸、弱鹼</i>那一邊走。</p>
+<p><b>酸的強度（由強到弱）</b></p>
+<p class="n">[[HClO4]]、[[HI]]、[[HBr]]、[[HCl]]、[[H2SO4]]、[[HNO3]]（在水中一樣強）&gt; [[H3O+]] &gt; [[H2SO3]] &gt; [[HSO4-]] &gt; [[H3PO4]] &gt; [[HF]] &gt; [[HNO2]] &gt; [[CH3COOH]] &gt; [[H2CO3]] &gt; [[H2S]] &gt; [[HCN]] &gt; [[NH4+]] &gt; [[HCO3-]] &gt; [[H2O]]</p>
+</div>
+
+<h2>3-3 酸鹼的解離平衡 <small>p.123～135</small></h2>
+
+<div class="c">
+<h3>水的解離與 $K_w$</h3>
+<div class="f">$K_w=[\ce{H+}][\ce{OH-}]=$ <i class="k">$1.0\times10^{-14}$</i>（25 °C）</div>
+<p>水解離是<i class="k">吸熱</i>：溫度↑ → $K_w$ <i class="k">變大</i> → 中性的 pH <i class="k">小於 7</i></p>
+<p>中性的定義：<i class="k">$[\ce{H+}]=[\ce{OH-}]=\sqrt{K_w}$</i>，中性 pH $=\dfrac{\text{p}K_w}{2}$</p>
+<p>p$K_w=$ pH $+$ pOH</p>
+<p class="n">$K_w$ 只跟溫度有關，加酸、加鹼、加鹽都不變。</p>
+<div class="x">✗ 熱水 pH &lt; 7 所以是酸性（純水永遠中性）<br>✗ 不是 25 °C 還拿 7 來比</div>
+</div>
+
+<div class="c">
+<h3>強酸、強鹼（要背）</h3>
+<p>強酸：<i class="k">[[HClO4]]、[[HI]]、[[HBr]]、[[HCl]]、[[H2SO4]]、[[HNO3]]</i></p>
+<p>強鹼：<i class="k">[[NaOH]]、[[KOH]]、[[RbOH]]、[[CsOH]]、[[Ca(OH)2]]、[[Sr(OH)2]]、[[Ba(OH)2]]</i></p>
+<p>全部解離，$\alpha\approx100\%$，$[\ce{H+}]=C_0$。</p>
+</div>
+
+<div class="c">
+<h3>弱酸 HA（初濃度 $C_0$，解離 $x$）</h3>
+<div class="f">$K_a=\dfrac{[\ce{H+}][\ce{A-}]}{[\ce{HA}]}=\dfrac{x^2}{C_0-x}$</div>
+<p>可以把 $C_0-x$ 當成 $C_0$ 的條件：<i class="k">$\alpha&lt;5\%$ 或 $C_0\ge1000K_a$</i></p>
+<div class="f"><i class="k">$[\ce{H+}]=\sqrt{C_0K_a}$</i>　　<i class="k">$\alpha=\dfrac{x}{C_0}=\sqrt{\dfrac{K_a}{C_0}}$</i></div>
+<p>倒過來求：<i class="k">$K_a=\dfrac{x^2}{C_0}=C_0\alpha^2$</i>（$x$ 由 pH 或 $\alpha$ 得到）</p>
+<p class="n">不能省略時解 $x^2+K_ax-C_0K_a=0$。</p>
+<p>$K_a$ 只跟<i class="k">酸的種類和溫度</i>有關；$K_a$ 愈大酸愈強。</p>
+</div>
+
+<div class="c">
+<h3>弱鹼（[[NH3]]）：把 [[H+]] 換成 [[OH-]]</h3>
+<div class="f"><i class="k">$[\ce{OH-}]=\sqrt{C_0K_b}$</i>　　$\alpha=\sqrt{\dfrac{K_b}{C_0}}$</div>
+<div class="x">✗ 算出來的是 pOH，忘了用 14 去減</div>
+</div>
+
+<div class="c">
+<h3>弱酸加水稀釋</h3>
+<table class="t">
+<tr><td>$C_0$</td><td>$K_a$</td><td>$\alpha$</td><td>$[\ce{H+}]$</td><td>pH</td></tr>
+<tr><td>↓</td><td><i class="k">不變</i></td><td><i class="k">↑</i></td><td><i class="k">↓</i></td><td><i class="k">↑</i></td></tr>
+</table>
+<p>稀釋 100 倍：強酸 pH <i class="k">+2</i>，弱酸 pH 只 <i class="k">+1</i>。</p>
+<p>比強弱：全部換成 $K_a$ 再比。<b>濃度相同</b>才能直接比 $[\ce{H+}]$ 或 $\alpha$。</p>
+</div>
+
+<div class="c">
+<h3>弱酸溶液的三個關係式</h3>
+<p>質量平衡：<i class="k">$C_0=[\ce{HA}]+[\ce{A-}]$</i></p>
+<p>電荷平衡：<i class="k">$[\ce{H+}]=[\ce{A-}]+[\ce{OH-}]$</i></p>
+<p>大小：<i class="k">$[\ce{HA}]\gg[\ce{H+}]&gt;[\ce{A-}]$</i></p>
+<p class="n">弱鹼：$C_0=[\ce{BOH}]+[\ce{B+}]$；$[\ce{B+}]+[\ce{H+}]=[\ce{OH-}]$；$[\ce{BOH}]\gg[\ce{OH-}]&gt;[\ce{B+}]$</p>
+</div>
+
+<div class="c">
+<h3>多質子酸 [[H2A]]（$K_{a1}\gg K_{a2}$）</h3>
+<p>酸性強度和 $[\ce{H+}]$ 都由<i class="k">$K_{a1}$</i>決定，當成單質子弱酸算：</p>
+<div class="f"><i class="k">$[\ce{H+}]\approx[\ce{HA-}]=\sqrt{C_0K_{a1}}$</i>　<i class="k">$[\ce{A^2-}]\approx K_{a2}$</i></div>
+<p>質量平衡：<i class="k">$C_0=[\ce{H2A}]+[\ce{HA-}]+[\ce{A^2-}]$</i></p>
+<p>電荷平衡：<i class="k">$[\ce{H+}]=[\ce{HA-}]+2[\ce{A^2-}]+[\ce{OH-}]$</i></p>
+<p>大小：$[\ce{H2A}]\gg[\ce{H+}]&gt;[\ce{HA-}]\gg[\ce{A^2-}]$</p>
+<div class="x">✗ 有兩個 H 就把 $[\ce{H+}]$ 乘 2<br>✗ 電荷平衡的 $[\ce{A^2-}]$ 忘了乘 2（質量平衡不用乘）</div>
+</div>
+
+<div class="c">
+<h3>常見的 $K_a$、$K_b$（25 °C，題目會給）</h3>
+<table class="t">
+<tr><td>[[HF]]</td><td>$7.2\times10^{-4}$</td><td>[[CH3COOH]]</td><td>$1.8\times10^{-5}$</td></tr>
+<tr><td>[[HNO2]]</td><td>$4.0\times10^{-4}$</td><td>[[HClO]]</td><td>$3.5\times10^{-8}$</td></tr>
+<tr><td>[[HCOOH]]</td><td>$1.8\times10^{-4}$</td><td>[[NH3]]（$K_b$）</td><td>$1.8\times10^{-5}$</td></tr>
+</table>
+<table class="t">
+<tr><th></th><th>$K_{a1}$</th><th>$K_{a2}$</th><th>$K_{a3}$</th></tr>
+<tr><td>[[H2SO4]]</td><td>極大</td><td>$1.0\times10^{-2}$</td><td></td></tr>
+<tr><td>[[H2C2O4]]</td><td>$5.4\times10^{-2}$</td><td>$5.3\times10^{-5}$</td><td></td></tr>
+<tr><td>[[H3PO4]]</td><td>$7.5\times10^{-3}$</td><td>$6.2\times10^{-8}$</td><td>$4.8\times10^{-13}$</td></tr>
+<tr><td>[[H2CO3]]</td><td>$4.3\times10^{-7}$</td><td>$5.6\times10^{-11}$</td><td></td></tr>
+<tr><td>[[H2S]]</td><td>$1.0\times10^{-7}$</td><td>$1.2\times10^{-14}$</td><td></td></tr>
+</table>
+</div>
+
+<h2>3-4 鹽類 <small>p.139～148</small></h2>
+
+<div class="c">
+<h3>鹽的種類</h3>
+<table class="t">
+<tr><td>正鹽</td><td>沒有可解離的 H 或 OH</td><td>[[Na2SO4]]、[[Na3PO4]]</td></tr>
+<tr><td>酸式鹽</td><td>還有可解離的 H</td><td>[[NaHCO3]]、[[KHSO4]]、[[NaH2PO4]]</td></tr>
+<tr><td>鹼式鹽</td><td>還有可解離的 OH</td><td>[[Ca(OH)Cl]]、[[Mg(OH)Cl]]</td></tr>
+<tr><td>複鹽</td><td>兩種以上的陽（陰）離子</td><td>明礬 $\ce{KAl(SO4)2*12H2O}$</td></tr>
+<tr><td>錯鹽</td><td>有 [ ] 錯離子</td><td>$\ce{K4[Fe(CN)6]}$、$\ce{[Ag(NH3)2]Cl}$</td></tr>
+</table>
+<div class="x">✗ [[Na2HPO3]]、[[NaH2PO2]] 看到 H 就當酸式鹽：它們是<b>正鹽</b>（那些 H 掉不下來）</div>
+</div>
+
+<div class="c">
+<h3>鹽的酸鹼性：看離子是誰留下來的</h3>
+<p>強酸的陰離子、強鹼的陽離子：<i class="k">不水解，中性</i></p>
+<p>弱酸的陰離子：<i class="k">水解，鹼性</i>　$\ce{F- + H2O <=> HF + OH-}$</p>
+<p>弱鹼的陽離子：<i class="k">水解，酸性</i>　$\ce{NH4+ + H2O <=> NH3 + H3O+}$</p>
+<table class="t">
+<tr><th>酸 ＋ 鹼</th><th>鹽</th><th>例子</th></tr>
+<tr><td>強 ＋ 強</td><td><i class="k">中性</i></td><td>[[NaCl]]、[[KNO3]]、[[BaCl2]]</td></tr>
+<tr><td>弱酸 ＋ 強鹼</td><td><i class="k">鹼性</i></td><td>[[CH3COONa]]、[[Na2CO3]]、[[KF]]</td></tr>
+<tr><td>強酸 ＋ 弱鹼</td><td><i class="k">酸性</i></td><td>[[NH4Cl]]、[[NH4NO3]]、[[Cu(NO3)2]]</td></tr>
+<tr><td>弱 ＋ 弱</td><td><i class="k">比 $K_a$ 和 $K_b$</i></td><td>[[CH3COONH4]] 中性；[[NH4F]] 酸性；[[(NH4)2S]] 鹼性</td></tr>
+</table>
+</div>
+
+<div class="c">
+<h3>共軛酸鹼對的 $K_a$、$K_b$</h3>
+<div class="f"><i class="k">$K_a\times K_b=K_w$</i></div>
+<p>弱酸的鹽 [[A-]]：$K_b=$ <i class="k">$\dfrac{K_w}{K_a}$</i>，<i class="k">$[\ce{OH-}]=\sqrt{C\times K_b}$</i></p>
+<p>弱鹼的鹽 [[NH4+]]：$K_a=$ <i class="k">$\dfrac{K_w}{K_b}$</i>，<i class="k">$[\ce{H+}]=\sqrt{C\times K_a}$</i></p>
+<div class="x">✗ 直接拿醋酸的 $K_a$ 去算醋酸鈉（要先換成 $K_b$）</div>
+</div>
+
+<div class="c">
+<h3>酸式鹽 NaHA：比兩條路</h3>
+<p>丟球（解離）：$K_{a2}$　　搶球（水解）：$K_b=\dfrac{K_w}{K_{a1}}$</p>
+<p>$K_{a2}&gt;K_b$ → <i class="k">酸性</i>；$K_{a2}&lt;K_b$ → <i class="k">鹼性</i></p>
+<p><b>鹼性（背這三個）</b>：<i class="k">[[HCO3-]]、[[HS-]]、[[HPO4^2-]]</i></p>
+<p><b>酸性</b>：<i class="k">[[HSO4-]]、[[HSO3-]]、[[HC2O4-]]、[[H2PO4-]]、[[H2PO3-]]</i></p>
+<div class="x">✗ 酸式鹽一定是酸性（[[NaHCO3]] 是鹼性）</div>
+</div>
+
+<div class="c">
+<h3>常見離子的酸鹼性</h3>
+<table class="t">
+<tr><th></th><th>陽離子</th><th>陰離子</th></tr>
+<tr><td>中性</td><td>[[Na+]]、[[K+]]、[[Rb+]]、[[Cs+]]、[[Ca^2+]]、[[Sr^2+]]、[[Ba^2+]]</td><td>[[ClO4-]]、[[I-]]、[[Br-]]、[[Cl-]]、[[NO3-]]、[[SO4^2-]]</td></tr>
+<tr><td>酸性</td><td>[[NH4+]]、[[Be^2+]]、[[Mg^2+]]、[[Cu^2+]]、[[Al^3+]]、[[Fe^3+]]</td><td>[[HSO4-]]、[[HSO3-]]、[[HC2O4-]]、[[H2PO4-]]、[[H2PO3-]]</td></tr>
+<tr><td>鹼性</td><td>—</td><td>[[F-]]、[[CH3COO-]]、[[CN-]]、[[NO2-]]、[[CO3^2-]]、[[C2O4^2-]]、[[SO3^2-]]、[[S^2-]]、[[PO4^3-]]、[[HPO3^2-]]、[[H2PO2-]]；[[HCO3-]]、[[HS-]]、[[HPO4^2-]]</td></tr>
+</table>
+<p class="n">磷酸的鈉鹽：[[NaH2PO4]] 酸性；[[Na2HPO4]]、[[Na3PO4]] 鹼性。</p>
+</div>
+
+<h2>3-5 緩衝溶液 <small>p.152～159</small></h2>
+
+<div class="c">
+<h3>緩衝溶液是什麼</h3>
+<p>組成：<i class="k">弱酸 ＋ 它的鹽（共軛鹼）</i>，或<i class="k">弱鹼 ＋ 它的鹽（共軛酸）</i></p>
+<p class="n">[[CH3COOH]]／[[CH3COO-]]、[[H2CO3]]／[[HCO3-]]、[[NH3]]／[[NH4+]]</p>
+<p>加<b>少量</b>強酸、強鹼：pH <i class="k">只變一點點</i>；加水稀釋：pH <i class="k">幾乎不變</i></p>
+<div class="x">✗ 強酸 ＋ 它的鹽（[[HCl]] ＋ [[NaCl]]）不是緩衝溶液</div>
+</div>
+
+<div class="c">
+<h3>緩衝溶液的 pH</h3>
+<div class="f"><i class="k">$[\ce{H+}]=K_a\times\dfrac{[\ce{HA}]}{[\ce{A-}]}=K_a\times\dfrac{n_{\ce{HA}}}{n_{\ce{A-}}}$</i></div>
+<div class="f"><i class="k">$[\ce{OH-}]=K_b\times\dfrac{n_{\ce{NH3}}}{n_{\ce{NH4+}}}$</i></div>
+<p class="n">同一杯體積相同，所以直接用 mol 比。另一種寫法：pH $=$ p$K_a+\log\dfrac{n_{\ce{A-}}}{n_{\ce{HA}}}$</p>
+<p>加 $x$ mol 強酸：<i class="k">$[\ce{H+}]=K_a\times\dfrac{n_{\ce{HA}}+x}{n_{\ce{A-}}-x}$</i></p>
+<p>加 $y$ mol 強鹼：<i class="k">$[\ce{H+}]=K_a\times\dfrac{n_{\ce{HA}}-y}{n_{\ce{A-}}+y}$</i></p>
+<p>加水：比值不變 → $[\ce{H+}]$ 不變</p>
+</div>
+
+<div class="c">
+<h3>三種配法（反應完兩個都還在）</h3>
+<table class="t">
+<tr><td>① 弱酸 ＋ 弱酸鹽</td><td>[[CH3COOH]] ＋ [[CH3COONa]]</td></tr>
+<tr><td>② <i class="k">過量</i>弱酸 ＋ 強鹼</td><td>過量 [[CH3COOH]] ＋ [[NaOH]]</td></tr>
+<tr><td>③ 強酸 ＋ <i class="k">過量</i>弱酸鹽</td><td>[[HCl]] ＋ 過量 [[CH3COONa]]</td></tr>
+</table>
+<p class="n">弱鹼版：[[NH3]] ＋ [[NH4Cl]]；過量 [[NH3]] ＋ [[HCl]]；[[NaOH]] ＋ 過量 [[NH4Cl]]</p>
+<div class="x">✗ 剛好完全中和（或強的過量）也當緩衝：只剩鹽，或剩強酸強鹼，都不是</div>
+</div>
+
+<div class="c">
+<h3>緩衝能力</h3>
+<p>① $n_{\ce{HA}}$、$n_{\ce{A-}}$ 愈<i class="k">大</i>愈好　② 兩個愈<i class="k">接近</i>愈好</p>
+<p>③ <i class="k">1：1</i> 時最好，此時 <i class="k">$[\ce{H+}]=K_a$，pH $=$ p$K_a$</i></p>
+<p>要配某個 pH：選 <i class="k">p$K_a$ 最接近那個 pH</i> 的酸。</p>
+<p class="n">血液 pH 7.35～7.45，靠 [[H2CO3]]／[[HCO3-]] 等緩衝對維持。</p>
+</div>
+
+<h2>3-6 酸鹼滴定與滴定曲線 <small>p.164～179</small></h2>
+
+<div class="c">
+<h3>當量點：酸給的球 ＝ 鹼接的球</h3>
+<div class="f"><i class="k">$C_A\times V_A\times a=C_B\times V_B\times b$</i></div>
+<p>$a$、$b$：1 mol 酸（鹼）能給幾 mol [[H+]]（[[OH-]]）。<b>不管強弱都用這條。</b></p>
+<table class="t">
+<tr><td>[[H2SO4]]、[[H2C2O4]]</td><td><i class="k">2</i></td><td>[[Ca(OH)2]]、[[Mg(OH)2]]</td><td><i class="k">2</i></td></tr>
+<tr><td>[[H3PO4]]</td><td><i class="k">3</i></td><td>[[Na2CO3]]、[[CaCO3]]</td><td><i class="k">2</i></td></tr>
+<tr><td>[[H3PO3]]</td><td><i class="k">2</i></td><td>[[NaHCO3]]、[[NH3]]</td><td><i class="k">1</i></td></tr>
+<tr><td>[[H3PO2]]</td><td><i class="k">1</i></td><td>[[CO2]]、[[SO2]]（當酸）</td><td><i class="k">2</i></td></tr>
+</table>
+<p class="n">固體用 質量 ÷ 式量 算 mol。反滴定：所有酸的 [[H+]] ＝ 所有鹼的 [[OH-]]。</p>
+</div>
+
+<div class="c">
+<h3>三個「點」</h3>
+<p><b>當量點</b>：<i class="k">酸鹼剛好反應完</i>（$n_{\ce{H+}}=n_{\ce{OH-}}$）</p>
+<p><b>滴定終點</b>：<i class="k">指示劑變色</i>的那一點</p>
+<p><b>中性點</b>：<i class="k">pH = 7</i>（25 °C）</p>
+<table class="t">
+<tr><th>滴定</th><th>當量點的 pH</th><th>因為只剩</th></tr>
+<tr><td>強酸 ＋ 強鹼</td><td><i class="k">= 7</i></td><td>[[NaCl]]（中性）</td></tr>
+<tr><td>弱酸 ＋ 強鹼</td><td><i class="k">&gt; 7</i></td><td>[[A-]]（水解成鹼性）</td></tr>
+<tr><td>強酸 ＋ 弱鹼</td><td><i class="k">&lt; 7</i></td><td>[[NH4+]]（水解成酸性）</td></tr>
+</table>
+</div>
+
+<div class="c">
+<h3>強鹼滴定弱酸：五個階段</h3>
+<table class="t">
+<tr><th>階段</th><th>瓶子裡</th><th>算法</th></tr>
+<tr><td>起始</td><td>HA</td><td><i class="k">$[\ce{H+}]=\sqrt{C_0K_a}$</i></td></tr>
+<tr><td>當量點前</td><td>HA ＋ [[A-]]<br>（緩衝）</td><td><i class="k">$[\ce{H+}]=K_a\times\dfrac{n_{\ce{HA}}}{n_{\ce{A-}}}$</i></td></tr>
+<tr><td>半當量點</td><td>各一半</td><td><i class="k">pH $=$ p$K_a$</i></td></tr>
+<tr><td>當量點</td><td>只有 [[A-]]</td><td><i class="k">$[\ce{OH-}]=\sqrt{C_s\times\dfrac{K_w}{K_a}}$</i></td></tr>
+<tr><td>當量點後</td><td>[[NaOH]] 過量</td><td><i class="k">$[\ce{OH-}]=\dfrac{\text{過量的 mol}}{V_A+V_B}$</i></td></tr>
+</table>
+<p class="n">強酸滴定弱鹼：全部對調（起始 $\sqrt{C_0K_b}$、半當量點 $[\ce{OH-}]=K_b$、當量點 $[\ce{H+}]=\sqrt{C_sK_w/K_b}$）。</p>
+<div class="x">✗ $C_s$ 用原來的濃度：體積變大了，$C_s=$ mol ÷ <b>總體積</b></div>
+</div>
+
+<div class="c">
+<h3>強鹼滴定強酸</h3>
+<p>當量點前：<i class="k">$[\ce{H+}]=\dfrac{C_AV_A-C_BV_B}{V_A+V_B}$</i></p>
+<p>當量點：<i class="k">pH = 7</i></p>
+<p>當量點後：<i class="k">$[\ce{OH-}]=\dfrac{C_BV_B-C_AV_A}{V_A+V_B}$</i></p>
+</div>
+
+<div class="c">
+<h3>滴定曲線的樣子</h3>
+<table class="t">
+<tr><th></th><th>強酸強鹼</th><th>有一邊是弱的</th></tr>
+<tr><td>緩衝（平緩）段</td><td><i class="k">沒有</i></td><td><i class="k">有</i></td></tr>
+<tr><td>垂直段</td><td><i class="k">長</i>（pH 約 4～10）</td><td><i class="k">短</i></td></tr>
+<tr><td>當量點</td><td>pH = 7</td><td>弱酸 &gt; 7；弱鹼 &lt; 7</td></tr>
+</table>
+<p>垂直段：強鹼滴弱酸 pH 約 <i class="k">7～11</i>；強酸滴弱鹼 pH 約 <i class="k">3～7</i></p>
+<p class="n">半當量點（體積是當量點的一半）可以直接讀出 p$K_a$。</p>
+</div>
+
+<div class="c">
+<h3>指示劑</h3>
+<p>選法：<i class="k">變色範圍要落在垂直段裡</i></p>
+<table class="t">
+<tr><th>指示劑</th><th>酸型色</th><th>變色範圍</th><th>鹼型色</th></tr>
+<tr><td>甲基橙</td><td>紅</td><td><i class="k">3.2～4.4</i></td><td>黃</td></tr>
+<tr><td>甲基紅</td><td>紅</td><td><i class="k">4.2～6.3</i></td><td>黃</td></tr>
+<tr><td>石蕊</td><td>紅</td><td>4.5～8.3</td><td>藍</td></tr>
+<tr><td>溴瑞香草酚藍</td><td>黃</td><td>6.0～7.6</td><td>藍</td></tr>
+<tr><td>酚紅</td><td>黃</td><td>6.8～8.4</td><td>紅</td></tr>
+<tr><td>酚酞</td><td>無</td><td><i class="k">8.2～10.0</i></td><td>紅</td></tr>
+<tr><td>茜素黃 R</td><td>黃</td><td>10.1～12.0</td><td>紅</td></tr>
+</table>
+<p>強鹼滴弱酸 → <i class="k">酚酞</i>　強酸滴弱鹼 → <i class="k">甲基紅、甲基橙</i>　強酸強鹼 → 都可以</p>
+</div>
+
+<div class="c">
+<h3>操作與兩個當量點</h3>
+<p>滴定管：用<i class="k">要裝的溶液</i>潤洗。錐形瓶：<i class="k">不可以</i>潤洗（只用水洗）。</p>
+<p>酚酞終點：變色<i class="k">30 秒</i>不消失。讀刻度看彎月面最低點。</p>
+<p><b>[[NaOH]] 滴 [[H2CO3]]</b>：第一當量點得 <i class="k">[[NaHCO3]]</i>，第二得 <i class="k">[[Na2CO3]]</i>（都鹼性）</p>
+<p><b>[[HCl]] 滴 [[Na2CO3]]</b>：第一當量點得 <i class="k">[[NaHCO3]]</i>（鹼性），第二得 <i class="k">[[CO2]]</i>（酸性）</p>
+</div>
+
+</div>
+
+<p class="n noprint" style="margin-top:14px">想看每一條怎麼用：<a href="ch3-3.html?openExternalBrowser=1">3-3 解離平衡</a>、<a href="ch3-4.html?openExternalBrowser=1">3-4 鹽類</a>、<a href="ch3-5.html?openExternalBrowser=1">3-5 緩衝</a>、<a href="ch3-6.html?openExternalBrowser=1">3-6 滴定</a>。</p>
+</div>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/mhchem.min.js"></script>
+<script src="vendor/motion.js"></script>
+<script src="common.js?v=2"></script>
+<script>
+(() => {
+  const tg = $('#tg'), rs = $('#rs'), ks = $$('i.k');
+  const set = on => { document.body.classList.toggle('test', on); tg.textContent = on ? '結束自我測驗（全部顯示）' : '遮起來考自己'; tg.classList.toggle('ghost', on); rs.hidden = $('#tt').hidden = !on; ks.forEach(k => k.classList.remove('show')); };
+  tg.onclick = () => set(!document.body.classList.contains('test'));
+  rs.onclick = () => ks.forEach(k => k.classList.remove('show'));
+  document.addEventListener('click', e => { const k = e.target.closest && e.target.closest('i.k'); if (k && document.body.classList.contains('test')) k.classList.toggle('show'); });
+})();
+</script>
+</body>
+</html>
